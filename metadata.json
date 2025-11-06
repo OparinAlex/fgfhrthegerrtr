@@ -1,0 +1,7 @@
+{
+  "name": "Neuro-Site дэмо версия",
+  "description": "An adaptive web interface for a Neuro-site, featuring a conversational AI assistant that consults clients using a knowledge base and supports real-time voice conversations via Gemini's Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
